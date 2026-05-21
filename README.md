@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Unifi-Controller
 =======
 # dependencies
@@ -22,4 +21,3 @@ Also Edit init-mongo.js file and add on Lines 1,2 the UserName and Password you 
 # Docker-Compose 
 From inside UnifiController run
 docker compose up -d
->>>>>>> c3978ad (Push Remote Repo)
